@@ -12,9 +12,8 @@ show_toc: true
 
 ## Pré-requis
 
-```stepper
-# Connaitre la structure de base d'un document HTML
-```cshtml
+Connaitre la structure de base d'un document HTML.
+```html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -25,7 +24,6 @@ show_toc: true
     <p>Hello World</p>
 </body>
 </html>
-```
 ```
 
 ## Introduction
@@ -42,19 +40,19 @@ Des guides complets (et en français) existent sur le web, notamment :
 
 **MDN, le site de Mozilla pour les devs**
 
-[Lien vers la ressource](https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting)
+[https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting](https://developer.mozilla.org/fr/docs/Learn_web_development/Core/Scripting)
 {:.alert-info}
 
 **Un site/livre avec plus de 1000 pages à jour**
 
-[Lien vers la ressource](https://fr.javascript.info/)
+[https://fr.javascript.info/](https://fr.javascript.info/)
 {:.alert-info}
 
 Nous avons aussi créé nos propres ressources pour une découverte pas à pas. Tu peux commencer par regarder ces ressources pour découvrir les concepts de base :
 
-[Voir la ressource "JS Basics 01 - Qu'est-ce que JavaScript"](https://simplonco.github.io/dev-web-js-basics-01-qu-est-ce-que-javascript/)
+[JS Basics 01 - Qu'est-ce que JavaScript](https://simplonco.github.io/dev-web-js-basics-01-qu-est-ce-que-javascript/)
 
-[Voir la ressource "JS Basics 02 - Syntaxe et concepts de base"](https://simplonco.github.io/dev-web-js-basics-02-syntaxe-et-concepts-de-base/)
+[JS Basics 02 - Syntaxe et concepts de base](https://simplonco.github.io/dev-web-js-basics-02-syntaxe-et-concepts-de-base/)
 
 Pour expérimenter tout ça, tu vas développer une calculette basique dans ton navigateur.
 
@@ -98,9 +96,9 @@ Dans l'inspecteur :
 
 Maintenant que tu as un "bac à sable" pour faire des expériences, tu peux commencer le développement de ta calculatrice. Si la notion de "variable" ne te parle pas encore, tu peux regarder les ressources suivantes avant de continuer :
 
-[Voir la ressource "JS Basics 03 - Les variables"](https://simplonco.github.io/dev-web-js-basics-03-les-variables/)
+[JS Basics 03 - Les variables](https://simplonco.github.io/dev-web-js-basics-03-les-variables/)
 
-[Voir la ressource "JS Basics 04 - Les types de données"](https://simplonco.github.io/dev-web-js-basics-04-les-types-de-donnees/)
+[JS Basics 04 - Les types de données](https://simplonco.github.io/dev-web-js-basics-04-les-types-de-donnees/)
 
 La première étape de la création de notre calculatrice consiste à **instancier** des variables.
 
@@ -164,7 +162,7 @@ Ajoute un `prompt` à la place du `"+"` pour la variable `operator`. De cette ma
 
 Tu vas créer un "embranchement" : selon la situation, ton code va prendre un chemin ou un autre. C'est le principe des "conditions" :
 
-[Voir la ressource "JS Basics 05 - Les instructions conditionnelles"](https://simplonco.github.io/dev-web-js-basics-05-les-instructions-conditionnelles/)
+[JS Basics 05 - Les instructions conditionnelles](https://simplonco.github.io/dev-web-js-basics-05-les-instructions-conditionnelles/)
 
 Mets en place une condition sur la variable `operator` :
 
@@ -257,13 +255,13 @@ Tu as presque fini ! Maintenant que tu as fait une première condition, ajoute l
 
 Tu peux explorer d'autres notions fondamentales des langages de programmation dans ces ressources :
 
-[Voir la ressource "JS Basics 06 - Les fonctions"](https://simplonco.github.io/dev-web-js-basics-06-les-fonctions/)
+[JS Basics 06 - Les fonctions](https://simplonco.github.io/dev-web-js-basics-06-les-fonctions/)
 
-[Voir la ressource "JS Basics 07 - Les tableaux"](https://simplonco.github.io/dev-web-js-basics-07-les-tableaux/)
+[JS Basics 07 - Les tableaux](https://simplonco.github.io/dev-web-js-basics-07-les-tableaux/)
 
-[Voir la ressource "JS Basics 08 - Les boucles"](https://simplonco.github.io/dev-web-js-basics-08-les-boucles/)
+[JS Basics 08 - Les boucles](https://simplonco.github.io/dev-web-js-basics-08-les-boucles/)
 
-[Voir la ressource "JS Basics 09 - Les objets"](https://simplonco.github.io/dev-web-js-basics-09-les-objets/)
+[JS Basics 09 - Les objets](https://simplonco.github.io/dev-web-js-basics-09-les-objets/)
 
 ### More JS coming up
 
@@ -289,7 +287,7 @@ Puis :
 <details markdown="1">
 <summary>Voir la solution</summary>
 
-```php
+```html
 <!DOCTYPE html>
 <html lang="fr">
   <head>
@@ -334,7 +332,7 @@ Dans le même genre que le "Juste prix", j'ai voulu créé une machine à café.
 
 Malheureusement, j'ai renversé mon café sur le prototype et des parties du code ont été effacées :
 
-```php
+```html
 <!DOCTYPE html>
 <html lang="fr">
 
@@ -374,10 +372,3 @@ Malheureusement, j'ai renversé mon café sur le prototype et des parties du cod
 ```
 
 Aide-moi à retrouver le code complet en remplaçant les parties effacées `**1**`, `**2**`, ..., `**8**` par du JavaScript.
-
-Poste ton code comme solution de cette ressource.
-
-### Critères de validation
-
-* [ ] Le code est disponible.
-* [ ] Quand tu copies le code dans un fichier HTML, et que tu l'ouvres dans le navigateur, tu peux passer ta commande.
